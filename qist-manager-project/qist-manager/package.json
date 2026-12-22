@@ -1,0 +1,16 @@
+{
+  "name": "qist-manager",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile shop qist (installment) management system",
+  "scripts": {
+    "start": "node dev-server.js"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "mongodb": "^7.10.1"
+  }
+}
